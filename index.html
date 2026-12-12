@@ -6,10 +6,10 @@
   <title>Local Grounds — Ketchikan Espresso, Mermaid Bowls &amp; Counter Broadsheet</title>
   <meta name="description" content="Cozy Ketchikan coffee shop & Mermaid Bowl bar at 449 Mill St & 4970 N Tongass Hwy. Small-batch dark roast espresso, Mermaid Bowls, Breakfast Beast bagels, Lotus spritzers & local provisions." />
 
-  <!-- Google Fonts: Fraunces (Editorial Display), Plus Jakarta Sans (Modern Body), JetBrains Mono (Coordinates & Thermal Receipt) -->
+  <!-- Google Fonts: Syne, Instrument Serif, Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -19,24 +19,25 @@
       theme: {
         extend: {
           fontFamily: {
-            serif: ['Fraunces', 'Georgia', 'serif'],
+            display: ['Syne', 'sans-serif'],
+            serif: ['Instrument Serif', 'Georgia', 'serif'],
             sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
             mono: ['JetBrains Mono', 'monospace'],
           },
           colors: {
             harbor: {
-              bg: '#0C0E0D',
-              surface: '#141816',
-              elevated: '#1B201E',
+              bg: '#0D1110',
+              surface: '#151C1A',
+              elevated: '#1B2421',
               ink: '#F4EFE6',
-              teal: '#2EC4B6',
-              copper: '#E07A3A',
-              berry: '#E04F8A',
+              teal: '#2FA396',
+              copper: '#E07A3D',
+              berry: '#D94E86',
             },
             cedar: {
-              bg: '#F6F1E7',
-              surface: '#ECE3D3',
-              elevated: '#E2D6C2',
+              bg: '#FAF6F0',
+              surface: '#EFE7DA',
+              elevated: '#E5DAC8',
               ink: '#171513',
               teal: '#177E74',
               copper: '#C25B1E',
@@ -390,7 +391,7 @@
 
   <!-- Desktop Cursor-Following Broadsheet Photo Preview -->
   <div id="broadsheetCursorPreview" class="hidden lg:block" aria-hidden="true">
-    <img id="broadsheetCursorImg" src="Screenshot 2026-12-12 140254.jpg" alt="" class="w-full h-full object-cover" />
+    <img id="broadsheetCursorImg" src="Screenshot 2026-12-12 140413.jpg" alt="" class="w-full h-full object-cover" />
     <div id="broadsheetCursorLabel" class="absolute inset-x-0 bottom-0 px-3 py-1.5 bg-black/80 backdrop-blur-xs font-mono text-[10px] font-bold uppercase tracking-wider text-[#F4EFE6]">
       Local Grounds Ketchikan
     </div>
@@ -555,8 +556,8 @@
               <span>Coffee • Mermaid Bowls • Tea • Wraps</span>
             </div>
 
-            <h1 class="font-serif font-extrabold text-5xl sm:text-6xl xl:text-7xl tracking-tight leading-[1.02] hero-reveal">
-              Ketchikan <span class="italic" style="color: var(--accent-teal);">Dark Roast</span>, Mermaid Bowls &amp; Warm Wraps.
+            <h1 class="font-display font-extrabold text-4xl sm:text-6xl xl:text-7xl tracking-tight leading-[1.03] hero-reveal">
+              Ketchikan <span class="font-serif italic font-normal text-5xl sm:text-7xl xl:text-[5.25rem]" style="color: var(--accent-teal);">Dark Roast</span>, Mermaid Bowls &amp; Warm Wraps.
             </h1>
 
             <p class="text-base sm:text-lg max-w-2xl leading-relaxed opacity-85 hero-reveal">
@@ -658,7 +659,7 @@
             <!-- Floating Polaroid Card: Signature Berry Mermaid Bowl -->
             <div class="float-bowl-card hidden sm:block absolute -bottom-7 -left-7 w-48 rounded-2xl overflow-hidden shadow-2xl border-2 border-white/80 dark:border-[#2EC4B6]/60 bg-[#141816] z-20">
               <img
-                src="Screenshot 2026-12-12 140301.jpg"
+                src="Screenshot 2026-12-12 140403.jpg"
                 alt="Local Grounds Berry Mermaid Bowl topped with fresh strawberries, sliced kiwi, banana, coconut flakes, chia seeds, and crunchy granola"
                 class="w-full h-36 object-cover"
               />
@@ -703,7 +704,7 @@
               <span class="font-mono text-xs font-bold uppercase tracking-[0.22em]" style="color: var(--accent-copper);">
                 02 // Interactive Counter Ticket
               </span>
-              <h2 class="font-serif font-extrabold text-3xl sm:text-4xl mt-1.5 tracking-tight">
+              <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-1.5 tracking-tight">
                 Stamp Your Ketchikan Order Slip
               </h2>
               <p class="text-sm mt-2 opacity-80">
@@ -847,7 +848,7 @@
               <div class="tilt-glare"></div>
               <div class="relative h-[360px] sm:h-[440px] overflow-hidden">
                 <img
-                  src="Screenshot 2026-12-12 140254.jpg"
+                  src="Screenshot 2026-12-12 140413.jpg"
                   alt="Local Grounds hot coffee cup with circular green logo badge alongside caramel-drizzled iced latte with green straw"
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
@@ -880,7 +881,7 @@
               <div class="tilt-glare"></div>
               <div class="relative h-[360px] sm:h-[440px] overflow-hidden">
                 <img
-                  src="Screenshot 2026-12-12 140307.jpg"
+                  src="Screenshot 2026-12-12 140420.jpg"
                   alt="Toasted everything bagel breakfast sandwich stacked with egg, melted cheese, sausage, and bacon next to an iced latte"
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
@@ -913,7 +914,7 @@
               <div class="tilt-glare"></div>
               <div class="relative h-[360px] sm:h-[440px] overflow-hidden">
                 <img
-                  src="Screenshot 2026-12-12 140313.jpg"
+                  src="Screenshot 2026-12-12 140427.jpg"
                   alt="Deep purple blueberry banana smoothie in a Local Grounds cup with green straw next to a golden toasted ham egg and cheese croissant sandwich"
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
@@ -958,7 +959,7 @@
               <span class="font-mono text-xs font-bold uppercase tracking-[0.22em]" style="color: var(--accent-teal);">
                 03 // Ketchikan Chalkboard Broadsheet
               </span>
-              <h2 class="font-serif font-extrabold text-4xl mt-1.5 leading-tight">
+              <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-1.5 leading-tight">
                 Chalkboard Menu &amp; Exact Prices
               </h2>
               <p class="mt-2.5 text-sm opacity-80 leading-relaxed">
@@ -969,7 +970,7 @@
             <div class="tilt-stage rounded-3xl overflow-hidden shadow-xl border" style="border-color: var(--hairline);">
               <div class="tilt-glare"></div>
               <img
-                src="Screenshot 2026-12-12 140248.jpg"
+                src="Screenshot 2026-12-12 140437.jpg"
                 alt="Inside Local Grounds featuring warm knotty-pine walls, framed white-and-black chalkboard menus for Hot Drinks, Cold Drinks, Food, and Smoothies, and pastry case"
                 class="w-full h-80 object-cover"
                 loading="lazy"
@@ -1025,9 +1026,9 @@
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal-up">
           <div>
             <span class="font-mono text-xs font-bold uppercase tracking-[0.22em]" style="color: var(--accent-berry);">
-              04 // Covered Cedar Porch, Lunch &amp; Provisions
+              04 // Covered Cedar Porch, Kitchen &amp; Provisions
             </span>
-            <h2 class="font-serif font-extrabold text-4xl sm:text-5xl mt-2 leading-tight">
+            <h2 class="font-display font-extrabold text-3xl sm:text-5xl mt-2 leading-tight">
               A Warm Ketchikan Stop Right Off the Docks
             </h2>
           </div>
@@ -1043,7 +1044,7 @@
             <div class="tilt-glare"></div>
             <div class="relative h-80 sm:h-96 overflow-hidden">
               <img
-                src="Screenshot 2026-12-12 140242.jpg"
+                src="Screenshot 2026-12-12 140456.jpg"
                 alt="Covered cedar walkway outside Local Grounds 449 Mill St with teal painted bench, colorful throw pillows, hanging flowers, and wooden Local Grounds sign"
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 loading="lazy"
@@ -1065,7 +1066,7 @@
             <div class="tilt-glare"></div>
             <div class="relative h-80 overflow-hidden">
               <img
-                src="Screenshot 2026-12-12 140319.jpg"
+                src="Screenshot 2026-12-12 140533.jpg"
                 alt="Crispy toasted artisan panini sandwich sliced in half with melted cheese, greens, tomato, and kettle chips on checkered paper"
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 loading="lazy"
@@ -1091,45 +1092,65 @@
             </div>
           </article>
 
-          <!-- Full-Width Provisions Shelf: Whole Bean Bags, Apparel & Local Art (12 Cols) -->
-          <article class="lg:col-span-12 tilt-stage rounded-3xl border overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-12 reveal-up" style="background-color: var(--bg-surface); border-color: var(--hairline);">
+          <!-- Cafe Counter & Fresh Treats Card 1 (6 Cols) -->
+          <article class="lg:col-span-6 tilt-stage rounded-3xl overflow-hidden border shadow-xl group reveal-up" style="background-color: var(--bg-surface); border-color: var(--hairline);">
             <div class="tilt-glare"></div>
-            <div class="lg:col-span-5 h-72 lg:h-auto overflow-hidden">
+            <div class="relative h-72 overflow-hidden">
               <img
-                src="Screenshot 2026-12-12 140324.jpg"
-                alt="Inside Local Grounds showing wooden retail shelves stocked with bagged whole-bean coffee, reusable tumblers, Local Grounds shirts, and local Alaskan artwork"
-                class="w-full h-full object-cover"
+                src="Screenshot 2026-12-12 140551.jpg"
+                alt="Local Grounds Ketchikan cafe counter, specialty beverages, and warm coastal hospitality"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 loading="lazy"
               />
-            </div>
-            <div class="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-center space-y-4">
-              <span class="font-mono text-xs font-extrabold uppercase tracking-widest" style="color: var(--accent-teal);">
-                Take Ketchikan Home // Retail Shelf
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full font-mono text-xs font-extrabold uppercase text-[#0C0E0D]" style="background-color: var(--accent-teal);">
+                Ketchikan Waterfront Favorite
               </span>
-              <h3 class="font-serif font-extrabold text-2xl sm:text-4xl">
-                Local Grounds Coffee Beans, Apparel &amp; Ketchikan Art
-              </h3>
-              <p class="text-sm sm:text-base opacity-85 leading-relaxed">
-                Browse our wooden shelves inside <strong>449 Mill St</strong> for fresh bagged roasts, Local Grounds tees &amp; hoodies, reusable travel tumblers, and locally painted Alaskan artwork.
+            </div>
+            <div class="p-6 space-y-2">
+              <h3 class="font-serif font-extrabold text-2xl">Handcrafted Espresso &amp; Cold Bar</h3>
+              <p class="text-sm opacity-80 leading-relaxed">
+                From velvety breves and iced mochas to blended Alaskan Lotus spritzers—crafted fast for locals and cruise visitors alike.
               </p>
-              <div class="flex flex-wrap gap-3 pt-1">
+            </div>
+          </article>
+
+          <!-- Cafe Counter & Fresh Treats Card 2 (6 Cols) -->
+          <article class="lg:col-span-6 tilt-stage rounded-3xl overflow-hidden border shadow-xl group reveal-up" style="background-color: var(--bg-surface); border-color: var(--hairline);">
+            <div class="tilt-glare"></div>
+            <div class="relative h-72 overflow-hidden">
+              <img
+                src="Screenshot 2026-12-12 140622.jpg"
+                alt="Inside Local Grounds showing wooden retail shelves stocked with bagged whole-bean coffee, reusable tumblers, Local Grounds shirts, and local Alaskan artwork"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                loading="lazy"
+              />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full font-mono text-xs font-extrabold uppercase text-white" style="background-color: var(--accent-berry);">
+                Take Ketchikan Home
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-serif font-extrabold text-2xl">Whole-Bean Roasts, Tees &amp; Local Art</h3>
+              <p class="text-sm opacity-80 leading-relaxed">
+                Browse our wooden shelves inside <strong>449 Mill St</strong> for fresh bagged roasts, Local Grounds apparel, tumblers, and local Alaskan art.
+              </p>
+              <div class="flex flex-wrap gap-2.5 pt-1">
                 <button
                   type="button"
                   data-stamp-name="Bag of Local Grounds Whole Bean Coffee"
                   data-stamp-price="Retail Shelf"
-                  class="sheen-fx px-5 py-3 rounded-xl font-mono text-xs font-extrabold uppercase tracking-wider text-[#0C0E0D]"
+                  class="sheen-fx px-4 py-2.5 rounded-xl font-mono text-xs font-extrabold uppercase tracking-wider text-[#0C0E0D]"
                   style="background-color: var(--accent-teal);"
                 >
-                  + Remind Me: Whole Bean Bag
+                  + Remind Me: Coffee Beans
                 </button>
                 <button
                   type="button"
                   data-stamp-name="Local Grounds Ketchikan Tee / Hoodie"
                   data-stamp-price="Apparel"
-                  class="px-5 py-3 rounded-xl font-mono text-xs font-extrabold uppercase tracking-wider border hover:opacity-80 transition"
+                  class="px-4 py-2.5 rounded-xl font-mono text-xs font-extrabold uppercase tracking-wider border hover:opacity-80 transition"
                   style="border-color: var(--hairline);"
                 >
-                  + Remind Me: Local Grounds Merch
+                  + Remind Me: Merch
                 </button>
               </div>
             </div>
@@ -1192,7 +1213,7 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- SECTION 5: FIXED LIQUID EDGE-BLUR GALLERY REEL (ALL 9 REAL PHOTOS)    -->
+    <!-- SECTION 5: FIXED LIQUID EDGE-BLUR GALLERY REEL (ALL 10 REAL PHOTOS)   -->
     <!-- ===================================================================== -->
     <section id="visual-reel" data-aura="46, 196, 182" class="py-20 lg:py-28 border-b" style="border-color: var(--hairline);">
       <div class="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14 mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 reveal-up">
@@ -1200,12 +1221,12 @@
           <span class="font-mono text-xs font-bold uppercase tracking-[0.22em]" style="color: var(--accent-teal);">
             05 // Interactive Visual Reel • Drag, Swipe, Arrow Keys, or Tap Side Frames
           </span>
-          <h2 class="font-serif font-extrabold text-3xl sm:text-5xl mt-1.5 leading-tight">
+          <h2 class="font-display font-extrabold text-3xl sm:text-5xl mt-1.5 leading-tight">
             Life at Local Grounds
           </h2>
         </div>
         <div class="px-4 py-2 rounded-full border font-mono text-xs font-bold inline-flex items-center gap-2.5 self-start sm:self-auto" style="background-color: var(--bg-surface); border-color: var(--hairline);">
-          <span id="edgeCarouselCounter" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold text-[#0C0E0D]" style="background-color: var(--accent-teal);">01 / 09</span>
+          <span id="edgeCarouselCounter" class="px-2 py-0.5 rounded-full text-[10px] font-extrabold text-[#0C0E0D]" style="background-color: var(--accent-teal);">01 / 10</span>
           <span id="edgeCarouselCaptionText" class="caption-morph">449 Mill St Cedar Storefront &amp; Teal Patio Benches</span>
         </div>
       </div>
@@ -1262,7 +1283,7 @@
               06 // 2 Ketchikan Locations • (907) 821-3747
             </div>
 
-            <h2 class="font-serif font-extrabold text-4xl sm:text-5xl leading-tight">
+            <h2 class="font-display font-extrabold text-3xl sm:text-5xl leading-tight">
               Find Local Grounds in Ketchikan.
             </h2>
 
@@ -1405,95 +1426,107 @@
 
   <script>
     // =========================================================================
-    // 1. VERIFIED LOCAL GROUNDS MENU & PHOTO DATA
+    // 1. VERIFIED MENU DATA & STATE
     // =========================================================================
-    const broadsheetMenu = [
-      { name: "Latte or Breve (Natural Latte)", price: "$5.50", cat: "coffee", photo: "Screenshot 2026-12-12 140254.jpg", desc: "Rich dark-roast espresso with steamed milk or velvety half & half." },
-      { name: "Brown Sugar Cinnamon Breve", price: "$5.50", cat: "coffee", photo: "Screenshot 2026-12-12 140254.jpg", desc: "Warm brown sugar and cinnamon swirled into espresso and creamy half & half." },
-      { name: "Dirty Chai Latte", price: "$5.50", cat: "coffee", photo: "Screenshot 2026-12-12 140254.jpg", desc: "Aromatic spiced chai tea latte boosted with a shot of dark-roast espresso." },
-      { name: "White Mocha or Classic Mocha", price: "$5.50", cat: "coffee", photo: "Screenshot 2026-12-12 140254.jpg", desc: "Dark-roast espresso blended with white or dark chocolate, hot or iced." },
-      { name: "Cold Brew Coffee", price: "$5.75", cat: "coffee", photo: "Screenshot 2026-12-12 140254.jpg", desc: "Slow-steeped Ketchikan cold brew served over ice." },
-      { name: "House Coffee / Americano / Cappuccino", price: "$2.50–$3.50", cat: "coffee", photo: "Screenshot 2026-12-12 140248.jpg", desc: "House Coffee ($2.50), Americano ($2.75), or frothy Cappuccino ($3.50)." },
+    const menuItems = [
+      { name: "Latte or Breve (Natural Latte)", price: "$5.50", cat: "coffee", tag: "Espresso", img: "Screenshot 2026-12-12 140413.jpg", desc: "Rich dark-roast espresso with steamed milk or velvety half & half." },
+      { name: "Brown Sugar Cinnamon Breve", price: "$5.50", cat: "coffee", tag: "Guest Favorite", img: "Screenshot 2026-12-12 140413.jpg", desc: "Warm brown sugar and cinnamon swirled into espresso and creamy half & half." },
+      { name: "Dirty Chai Latte", price: "$5.50", cat: "coffee", tag: "Spiced Favorite", img: "Screenshot 2026-12-12 140551.jpg", desc: "Aromatic spiced chai tea latte boosted with a shot of dark-roast espresso." },
+      { name: "White Mocha or Classic Mocha", price: "$5.50", cat: "coffee", tag: "Sweet Espresso", img: "Screenshot 2026-12-12 140413.jpg", desc: "Dark-roast espresso blended with white or dark chocolate, hot or iced." },
+      { name: "Cold Brew Coffee", price: "$5.75", cat: "coffee", tag: "Smooth & Bold", img: "Screenshot 2026-12-12 140551.jpg", desc: "Slow-steeped Ketchikan cold brew served over ice." },
+      { name: "House Coffee / Americano / Cappuccino", price: "$2.50–$3.50", cat: "coffee", tag: "Daily Classics", img: "Screenshot 2026-12-12 140437.jpg", desc: "House Coffee ($2.50), Americano ($2.75), or frothy Cappuccino ($3.50)." },
 
-      { name: "Berry Mermaid Bowl", price: "House Bowl", cat: "bowls", photo: "Screenshot 2026-12-12 140301.jpg", desc: "Thick wildberry blend topped with fresh strawberries, sliced kiwi, banana, coconut flakes, chia seeds & granola." },
-      { name: "The Anti-Ox / PB & J / Strawberry Pineapple Bowl", price: "House Bowl", cat: "bowls", photo: "Screenshot 2026-12-12 140301.jpg", desc: "Three signature superfood smoothie bowls loaded with fresh fruit and crunchy granola." },
-      { name: "Blueberry, Banana & Spinach Smoothie", price: "Fresh Blend", cat: "bowls", photo: "Screenshot 2026-12-12 140313.jpg", desc: "Antioxidant-packed smoothie blended with wild blueberries, ripe banana, and fresh spinach." },
-      { name: "Peanut Butter Protein / Pineapple Coconut / Strawberry Banana", price: "Fresh Blend", cat: "bowls", photo: "Screenshot 2026-12-12 140313.jpg", desc: "Thick fruit and protein smoothies blended cold to order." },
+      { name: "Berry Mermaid Bowl", price: "House Bowl", cat: "bowls", tag: "Signature Bowl", img: "Screenshot 2026-12-12 140403.jpg", desc: "Thick wildberry blend topped with fresh strawberries, sliced kiwi, banana, coconut flakes, chia seeds & granola." },
+      { name: "The Anti-Ox / PB & J / Strawberry Pineapple Bowl", price: "House Bowl", cat: "bowls", tag: "Mermaid Bowls", img: "Screenshot 2026-12-12 140403.jpg", desc: "Three signature superfood smoothie bowls loaded with fresh fruit and crunchy granola." },
+      { name: "Blueberry, Banana & Spinach Smoothie", price: "Fresh Blend", cat: "bowls", tag: "Green & Berry", img: "Screenshot 2026-12-12 140427.jpg", desc: "Antioxidant-packed smoothie blended with wild blueberries, ripe banana, and fresh spinach." },
+      { name: "Peanut Butter Protein / Pineapple Coconut / Strawberry Banana", price: "Fresh Blend", cat: "bowls", tag: "Smoothies", img: "Screenshot 2026-12-12 140427.jpg", desc: "Thick fruit and protein smoothies blended cold to order." },
 
-      { name: "Breakfast Beast Bagel Sandwich", price: "Morning Hit", cat: "food", photo: "Screenshot 2026-12-12 140307.jpg", desc: "Grilled jalapeño cheese or everything bagel stacked with sausage, ham, bacon, egg, and melted cheese." },
-      { name: "Ham & Cheese Croissant", price: "$7.00", cat: "food", photo: "Screenshot 2026-12-12 140313.jpg", desc: "Flaky golden croissant toasted with savory ham, egg, and melted cheese." },
-      { name: "Chicken Pesto or Turkey & Avocado Sandwich", price: "Lunch Deli", cat: "food", photo: "Screenshot 2026-12-12 140319.jpg", desc: "Pressed artisan sandwiches served warm with kettle chips—plus classic BLT & Club." },
-      { name: "CBR, Chicken Thai, Teriyaki Chicken or Veggie Wrap", price: "Fresh Wrap", cat: "food", photo: "Screenshot 2026-12-12 140319.jpg", desc: "Hearty tortillas stuffed with crisp greens, house sauces, and savory fillings." },
-      { name: "Chicken & Cheese Quesadilla / House Waffle", price: "Café Food", cat: "food", photo: "Screenshot 2026-12-12 140307.jpg", desc: "Golden grilled quesadillas, warm House Waffles, and Fruit & Yogurt Parfaits." },
+      { name: "Breakfast Beast Bagel Sandwich", price: "Morning Hit", cat: "food", tag: "House Legend", img: "Screenshot 2026-12-12 140420.jpg", desc: "Grilled jalapeño cheese bagel stacked with sausage, ham, bacon, egg, and melted cheese." },
+      { name: "Ham & Cheese Croissant", price: "$7.00", cat: "food", tag: "Warm Pastry", img: "Screenshot 2026-12-12 140427.jpg", desc: "Flaky golden croissant toasted with savory ham, egg, and melted cheese." },
+      { name: "Chicken Pesto or Turkey & Avocado Sandwich", price: "Lunch Deli", cat: "food", tag: "Fresh Sandwiches", img: "Screenshot 2026-12-12 140533.jpg", desc: "Pressed artisan sandwiches served warm with kettle chips—plus classic BLT & Club." },
+      { name: "CBR, Chicken Thai, Teriyaki Chicken or Veggie Wrap", price: "Fresh Wrap", cat: "food", tag: "Signature Wraps", img: "Screenshot 2026-12-12 140533.jpg", desc: "Hearty tortillas stuffed with crisp greens, house sauces, and savory fillings." },
+      { name: "Chicken & Cheese Quesadilla / House Waffle", price: "Café Food", cat: "food", tag: "All Day", img: "Screenshot 2026-12-12 140420.jpg", desc: "Golden grilled quesadillas, warm House Waffles, and Fruit & Yogurt Parfaits." },
 
-      { name: "Red Bull / Lotus Energy Spritzers & Slushees", price: "$6.50–$7.50", cat: "energy", photo: "Screenshot 2026-12-12 140254.jpg", desc: "Aurora Borealis, Solstice Sunrise, AK Sunset, Tye Dye ($6.75), Wildberry, Gold Rush & Trailhead." },
-      { name: "House-Made Lemonade or Blended Lemonade", price: "$6.25–$6.50", cat: "energy", photo: "Screenshot 2026-12-12 140248.jpg", desc: "Fresh-squeezed style House Lemonade ($6.50) or frosty Blended Lemonade ($6.25)." },
-      { name: "London Fog ($4.50) / Chai Tea ($5.50) / Italian Soda ($4.00)", price: "$4.00–$5.50", cat: "energy", photo: "Screenshot 2026-12-12 140248.jpg", desc: "Earl Grey vanilla London Fog, spiced Chai, or sparkling flavored Italian Sodas." }
+      { name: "Red Bull / Lotus Energy Spritzers & Slushees", price: "$6.50–$7.50", cat: "energy", tag: "Alaskan Flavors", img: "Screenshot 2026-12-12 140551.jpg", desc: "Aurora Borealis, Solstice Sunrise, AK Sunset, Tye Dye ($6.75), Wildberry, Gold Rush & Trailhead." },
+      { name: "House-Made Lemonade or Blended Lemonade", price: "$6.25–$6.50", cat: "energy", tag: "Refreshing", img: "Screenshot 2026-12-12 140551.jpg", desc: "Fresh-squeezed style House Lemonade ($6.50) or frosty Blended Lemonade ($6.25)." },
+      { name: "London Fog ($4.50) / Chai Tea ($5.50) / Italian Soda ($4.00)", price: "$4.00–$5.50", cat: "energy", tag: "Tea & Fizz", img: "Screenshot 2026-12-12 140437.jpg", desc: "Earl Grey vanilla London Fog, spiced Chai, or sparkling flavored Italian Sodas." }
     ];
 
-    let ticketItems = [];
-    let ticketBuilderTab = "bowl";
     let activeBroadsheetCat = "all";
     let broadsheetQuery = "";
+    let ticketBuilderTab = "bowl";
+    let ticketItems = [];
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
 
     // =========================================================================
-    // 2. GRACEFUL MULTI-EXTENSION IMAGE FALLBACKS & CUSTOM SVG ARTWORK
+    // 2. LOCAL IMAGE RESOLVER & KETCHIKAN SVG FALLBACK
     // =========================================================================
-    function createLocalGroundsPlaceholderSvg(title) {
-      const safe = (title || "Local Grounds Ketchikan").slice(0, 44).replace(/&/g, "&amp;").replace(/</g, "&lt;");
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720">
+    function createLocalGroundsFallbackSvg(label) {
+      const safe = escapeHtml((label || "Local Grounds Ketchikan").slice(0, 42));
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680">
         <defs>
           <linearGradient id="lgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#177E74"/>
-            <stop offset="55%" stop-color="#18201E"/>
+            <stop offset="55%" stop-color="#141816"/>
             <stop offset="100%" stop-color="#C25B1E"/>
           </linearGradient>
         </defs>
-        <rect width="900" height="720" fill="url(#lgGrad)"/>
-        <circle cx="450" cy="270" r="88" fill="#F4EFE6" fill-opacity="0.96"/>
-        <text x="450" y="264" text-anchor="middle" fill="#177E74" font-family="Georgia, serif" font-weight="800" font-size="24">LOCAL</text>
-        <text x="450" y="294" text-anchor="middle" fill="#141514" font-family="monospace" font-weight="800" font-size="14" letter-spacing="3">GROUNDS • #449</text>
-        <text x="450" y="425" text-anchor="middle" fill="#F4EFE6" font-family="Georgia, serif" font-weight="700" font-size="26">${safe}</text>
-        <text x="450" y="468" text-anchor="middle" fill="#F4EFE6" fill-opacity="0.85" font-family="monospace" font-weight="700" font-size="14" letter-spacing="2">449 MILL ST &amp; 4970 N TONGASS HWY • KETCHIKAN</text>
+        <rect width="900" height="680" fill="url(#lgGrad)"/>
+        <circle cx="450" cy="250" r="82" fill="#F4EFE6" fill-opacity="0.95"/>
+        <text x="450" y="244" text-anchor="middle" fill="#177E74" font-family="Georgia, serif" font-weight="800" font-size="22">LOCAL</text>
+        <text x="450" y="272" text-anchor="middle" fill="#141514" font-family="monospace" font-weight="800" font-size="13" letter-spacing="3">GROUNDS • #449</text>
+        <text x="450" y="398" text-anchor="middle" fill="#F4EFE6" font-family="Georgia, serif" font-weight="700" font-size="26">${safe}</text>
+        <text x="450" y="438" text-anchor="middle" fill="#F4EFE6" fill-opacity="0.82" font-family="monospace" font-weight="700" font-size="13" letter-spacing="3">449 MILL ST &amp; 4970 N TONGASS HWY • KETCHIKAN</text>
       </svg>`;
       return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
     }
 
-    function attachMultiExtensionFallback(img, rawSrc, altText) {
-      if (!img || !rawSrc) return;
+    function setLocalImageWithFallback(imgEl, rawSrc, altLabel) {
+      if (!imgEl || !rawSrc) return;
       const base = rawSrc.replace(/\.(jpg|jpeg|png|webp)$/i, "");
       const candidates = [
+        rawSrc,
+        `./${rawSrc}`,
         encodeURI(rawSrc),
-        `./${encodeURI(rawSrc)}`,
-        encodeURI(`${base}.png`),
-        encodeURI(`${base}.PNG`),
-        encodeURI(`${base}.JPG`)
-      ];
-      let attempt = 0;
+        `${base}.png`,
+        `${base}.PNG`,
+        `${base}.JPG`
+      ].filter((v, i, arr) => arr.indexOf(v) === i);
 
-      const tryNext = () => {
-        if (attempt < candidates.length) {
-          img.src = candidates[attempt++];
+      let idx = 0;
+      const onError = () => {
+        idx += 1;
+        if (idx < candidates.length) {
+          imgEl.src = candidates[idx];
         } else {
-          img.onerror = null;
-          img.src = createLocalGroundsPlaceholderSvg(altText || img.alt || "Local Grounds Ketchikan");
+          imgEl.removeEventListener("error", onError);
+          imgEl.src = createLocalGroundsFallbackSvg(altLabel || imgEl.alt);
         }
       };
 
-      img.onerror = tryNext;
-      tryNext();
+      imgEl.onerror = null;
+      imgEl.addEventListener("error", onError);
+      imgEl.src = candidates[0];
     }
 
     function installAllImageFallbacks() {
       document.querySelectorAll("img").forEach(img => {
         const rawSrc = img.getAttribute("src");
         if (!rawSrc || rawSrc.startsWith("data:") || rawSrc.startsWith("http")) return;
-        attachMultiExtensionFallback(img, rawSrc, img.alt);
+        setLocalImageWithFallback(img, rawSrc, img.alt || "Local Grounds Ketchikan");
       });
     }
 
     // =========================================================================
-    // 3. HERO DUAL-LOCATION SWITCHER (449 MILL ST vs 4970 N TONGASS HWY)
+    // 3. INTERACTIVE TWO-LOCATION HERO PORTAL SWITCHER
     // =========================================================================
     function setHeroStop(stopKey) {
       const millBtn = document.getElementById("stopMillBtn");
@@ -1504,178 +1537,171 @@
       const heroImg = document.getElementById("heroSpotlightImg");
       const heroTag = document.getElementById("heroPhotoTag");
       const heroTitle = document.getElementById("heroPhotoTitle");
-      if (!millBtn || !tongassBtn) return;
 
-      if (stopKey === "mill") {
-        millBtn.style.backgroundColor = "var(--accent-teal)";
-        millBtn.style.color = "#0C0E0D";
-        millBtn.classList.remove("opacity-75");
-
-        tongassBtn.style.backgroundColor = "transparent";
-        tongassBtn.style.color = "inherit";
-        tongassBtn.classList.add("opacity-75");
-
-        if (hoursBadge) {
-          hoursBadge.textContent = "DAILY: 7:00 AM – 4:00 PM";
-          hoursBadge.style.color = "var(--accent-copper)";
+      if (stopKey === "tongass") {
+        if (millBtn) {
+          millBtn.style.backgroundColor = "transparent";
+          millBtn.style.color = "inherit";
+          millBtn.classList.add("opacity-75");
         }
+        if (tongassBtn) {
+          tongassBtn.style.backgroundColor = "var(--accent-copper)";
+          tongassBtn.style.color = "#FFFFFF";
+          tongassBtn.classList.remove("opacity-75");
+        }
+        if (hoursBadge) hoursBadge.textContent = "M–F 6AM–6PM • SAT 7–6 • SUN 7–5";
+        if (titleText) titleText.textContent = "North Tongass Stand • 4970 N Tongass Hwy, Ketchikan, AK 99901";
+        if (subText) subText.textContent = "Early-bird 6 AM opening on weekdays • Full espresso bar, Mermaid Bowls, bagels & Lotus spritzers.";
+        if (heroTag) {
+          heroTag.textContent = "4970 N Tongass Hwy • Ketchikan";
+          heroTag.style.backgroundColor = "#E07A3A";
+          heroTag.style.color = "#FFFFFF";
+        }
+        if (heroTitle) heroTitle.textContent = "North Tongass Espresso & Bowl Stand";
+        if (heroImg) setLocalImageWithFallback(heroImg, "Screenshot 2026-12-12 140551.jpg", "Local Grounds 4970 N Tongass Hwy Stand");
+      } else {
+        if (tongassBtn) {
+          tongassBtn.style.backgroundColor = "transparent";
+          tongassBtn.style.color = "inherit";
+          tongassBtn.classList.add("opacity-75");
+        }
+        if (millBtn) {
+          millBtn.style.backgroundColor = "var(--accent-teal)";
+          millBtn.style.color = "#0C0E0D";
+          millBtn.classList.remove("opacity-75");
+        }
+        if (hoursBadge) hoursBadge.textContent = "DAILY: 7:00 AM – 4:00 PM";
         if (titleText) titleText.textContent = "Waterfront Shop • 449 Mill St, Ketchikan, AK 99901";
         if (subText) subText.textContent = "Walkable from the cruise berths • Covered cedar awning & teal patio benches.";
-        if (heroTag) heroTag.textContent = "449 Mill St • Waterfront";
-        if (heroTitle) heroTitle.textContent = "Local Grounds Coffee & Café";
-        if (heroImg) attachMultiExtensionFallback(heroImg, "Screenshot 2026-12-12 140235.jpg", "Local Grounds 449 Mill St");
-      } else {
-        tongassBtn.style.backgroundColor = "var(--accent-copper)";
-        tongassBtn.style.color = "#FFFFFF";
-        tongassBtn.classList.remove("opacity-75");
-
-        millBtn.style.backgroundColor = "transparent";
-        millBtn.style.color = "inherit";
-        millBtn.classList.add("opacity-75");
-
-        if (hoursBadge) {
-          hoursBadge.textContent = "M–F 6AM–6PM • SAT 7–6 • SUN 7–5";
-          hoursBadge.style.color = "var(--accent-teal)";
+        if (heroTag) {
+          heroTag.textContent = "449 Mill St • Waterfront";
+          heroTag.style.backgroundColor = "#2EC4B6";
+          heroTag.style.color = "#0C0E0D";
         }
-        if (titleText) titleText.textContent = "North Tongass Stand • 4970 N Tongass Hwy, Ketchikan, AK 99901";
-        if (subText) subText.textContent = "Convenient north-end espresso, Mermaid Bowls & Lotus spritzers • Call (907) 821-3747.";
-        if (heroTag) heroTag.textContent = "4970 N Tongass Hwy";
-        if (heroTitle) heroTitle.textContent = "North Tongass Espresso Stand";
-        if (heroImg) attachMultiExtensionFallback(heroImg, "Screenshot 2026-12-12 140242.jpg", "Local Grounds North Tongass");
+        if (heroTitle) heroTitle.textContent = "Local Grounds Coffee & Café";
+        if (heroImg) setLocalImageWithFallback(heroImg, "Screenshot 2026-12-12 140235.jpg", "Local Grounds 449 Mill St Storefront");
       }
     }
 
     // =========================================================================
-    // 4. THERMAL COUNTER RECEIPT & SLIDE-OVER DRAWER
+    // 4. THERMAL RECEIPT BUILDER & DRAWER LOGIC
     // =========================================================================
+    function switchTicketTab(tab) {
+      ticketBuilderTab = tab;
+      const forms = {
+        bowl: document.getElementById("ticketFormBowl"),
+        coffee: document.getElementById("ticketFormCoffee"),
+        lotus: document.getElementById("ticketFormLotus")
+      };
+      const tabs = {
+        bowl: { el: document.getElementById("tabTicketBowl"), bg: "var(--accent-berry)", fg: "#FFFFFF" },
+        coffee: { el: document.getElementById("tabTicketCoffee"), bg: "var(--accent-teal)", fg: "#0C0E0D" },
+        lotus: { el: document.getElementById("tabTicketLotus"), bg: "var(--accent-copper)", fg: "#FFFFFF" }
+      };
+
+      Object.keys(forms).forEach(key => {
+        if (forms[key]) forms[key].classList.toggle("hidden", key !== tab);
+        const btn = tabs[key]?.el;
+        if (!btn) return;
+        if (key === tab) {
+          btn.style.backgroundColor = tabs[key].bg;
+          btn.style.color = tabs[key].fg;
+          btn.classList.remove("opacity-75");
+        } else {
+          btn.style.backgroundColor = "transparent";
+          btn.style.color = "inherit";
+          btn.classList.add("opacity-75");
+        }
+      });
+    }
+
     function renderThermalReceipt() {
-      const cardContainer = document.getElementById("thermalReceiptItems");
-      const drawerContainer = document.getElementById("drawerReceiptList");
-      const countEl = document.getElementById("receiptItemTotalCount");
-      const railBadge = document.getElementById("railTicketCount");
-      const mobBadge = document.getElementById("mobileTicketCount");
+      const listEl = document.getElementById("thermalReceiptItems");
+      const drawerListEl = document.getElementById("drawerReceiptList");
+      const totalCountEl = document.getElementById("receiptItemTotalCount");
+      const railBadgeEl = document.getElementById("railTicketCount");
+      const mobileBadgeEl = document.getElementById("mobileTicketCount");
 
-      const total = ticketItems.length;
-      if (countEl) countEl.textContent = `${total} ${total === 1 ? "ITEM" : "ITEMS"}`;
-      if (railBadge) railBadge.textContent = String(total);
-      if (mobBadge) mobBadge.textContent = String(total);
+      const countStr = `${ticketItems.length} ${ticketItems.length === 1 ? "ITEM" : "ITEMS"}`;
+      if (totalCountEl) totalCountEl.textContent = countStr;
+      if (railBadgeEl) railBadgeEl.textContent = String(ticketItems.length);
+      if (mobileBadgeEl) mobileBadgeEl.textContent = String(ticketItems.length);
 
-      const emptyHtml = `<div class="text-center py-6 opacity-65 text-[11px]">--- TICKET #LG-449 EMPTY ---<br/>STAMP ANY MERMAID BOWL, LATTE OR SANDWICH</div>`;
-
-      if (cardContainer) {
-        cardContainer.innerHTML = total === 0
-          ? emptyHtml
-          : ticketItems.map((item, idx) => `
-              <div class="receipt-item-pop flex items-start justify-between gap-2 border-b border-black/15 pb-2">
-                <div class="leading-snug">
-                  <span class="font-extrabold">${String(idx + 1).padStart(2, "0")}.</span> ${escapeHtml(item.name)}
-                  <div class="text-[10px] opacity-70 uppercase">${escapeHtml(item.price)}</div>
-                </div>
-                <button
-                  type="button"
-                  data-remove-id="${item.id}"
-                  aria-label="Remove item"
-                  class="px-1.5 py-0.5 rounded bg-black/10 hover:bg-red-600 hover:text-white font-extrabold text-[10px] transition shrink-0"
-                >
-                  ✕
-                </button>
-              </div>
-            `).join("");
+      if (ticketItems.length === 0) {
+        const emptyHtml = `<div class="py-6 text-center opacity-65 text-[11px] leading-relaxed">NO ITEMS STAMPED YET.<br/>TAP ANY MENU ITEM OR CUSTOMIZER TO STAMP YOUR RECEIPT.</div>`;
+        if (listEl) listEl.innerHTML = emptyHtml;
+        if (drawerListEl) drawerListEl.innerHTML = `<div class="py-12 text-center opacity-70 space-y-2"><div class="font-bold text-sm">Ticket #LG-449 is Empty</div><p class="text-xs">Add a Mermaid Bowl, Breve, Bagel, or Lotus Spritzer from the page.</p></div>`;
+        return;
       }
 
-      if (drawerContainer) {
-        drawerContainer.innerHTML = total === 0
-          ? `<div class="text-center py-12 opacity-70 space-y-2"><p class="font-serif font-bold text-lg">Your Order Ticket is Empty</p><p class="text-xs">Tap "+ Stamp" on any Mermaid Bowl, Breve, or sandwich.</p></div>`
-          : ticketItems.map((item, idx) => `
-              <div class="p-3.5 rounded-2xl border flex items-center justify-between gap-3" style="background-color: var(--bg-surface); border-color: var(--hairline);">
-                <div>
-                  <div class="font-bold text-sm">${String(idx + 1).padStart(2, "0")}. ${escapeHtml(item.name)}</div>
-                  <div class="text-xs opacity-75 mt-0.5">${escapeHtml(item.price)}</div>
-                </div>
-                <button
-                  type="button"
-                  data-remove-id="${item.id}"
-                  aria-label="Remove item"
-                  class="px-2.5 py-1 rounded-lg border font-bold text-xs hover:bg-red-500/15"
-                  style="border-color: var(--hairline);"
-                >
-                  ✕
-                </button>
-              </div>
-            `).join("");
-      }
-    }
+      const inlineRowsHtml = ticketItems.map((it, idx) => `
+        <div class="receipt-item-pop flex items-start justify-between gap-2 pb-2 border-b border-black/10">
+          <div class="leading-snug">
+            <span class="font-extrabold">${String(idx + 1).padStart(2, "0")}.</span>
+            <span class="font-bold">${escapeHtml(it.name)}</span>
+            <span class="block text-[10px] opacity-70">[${escapeHtml(it.price)}]</span>
+          </div>
+          <button type="button" data-remove-id="${escapeHtml(it.id)}" aria-label="Remove item" class="px-1.5 py-0.5 rounded bg-black/10 hover:bg-red-600 hover:text-white font-extrabold text-[10px] transition shrink-0">
+            ✕
+          </button>
+        </div>
+      `).join("");
 
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+      const drawerRowsHtml = ticketItems.map((it, idx) => `
+        <div class="p-3.5 rounded-2xl border flex items-start justify-between gap-3" style="background-color: var(--bg-surface); border-color: var(--hairline);">
+          <div>
+            <div class="font-bold text-xs">${String(idx + 1).padStart(2, "0")}. ${escapeHtml(it.name)}</div>
+            <div class="text-[11px] opacity-75 mt-0.5">${escapeHtml(it.price)}</div>
+          </div>
+          <button type="button" data-remove-id="${escapeHtml(it.id)}" aria-label="Remove item" class="px-2 py-1 rounded-lg border text-[11px] font-bold hover:opacity-75" style="border-color: var(--hairline);">
+            Remove
+          </button>
+        </div>
+      `).join("");
+
+      if (listEl) listEl.innerHTML = inlineRowsHtml;
+      if (drawerListEl) drawerListEl.innerHTML = drawerRowsHtml;
     }
 
     function stampTicketItem(name, price) {
-      ticketItems.push({ id: Date.now() + Math.random(), name, price });
+      ticketItems.push({
+        id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        name: name || "Local Grounds Special",
+        price: price || "Café Item"
+      });
       renderThermalReceipt();
       showToast(`Stamped: ${name}`);
     }
 
     function removeTicketItem(id) {
-      ticketItems = ticketItems.filter(it => String(it.id) !== String(id));
+      ticketItems = ticketItems.filter(it => it.id !== id);
       renderThermalReceipt();
     }
 
     function copyTicketToClipboard() {
       if (ticketItems.length === 0) {
-        showToast("Stamp an item onto your ticket first!");
+        showToast("Stamp at least 1 item onto your ticket first!");
         return;
       }
       const lines = [
-        "LOCAL GROUNDS KETCHIKAN — ORDER TICKET #LG-449",
-        "449 Mill St / 4970 N Tongass Hwy • (907) 821-3747",
+        "LOCAL GROUNDS • KETCHIKAN ORDER TICKET (#LG-449)",
+        "449 Mill St & 4970 N Tongass Hwy • (907) 821-3747",
         "----------------------------------------",
         ...ticketItems.map((it, i) => `${i + 1}. ${it.name} [${it.price}]`)
-      ].join("\n");
-
+      ];
       const ta = document.createElement("textarea");
-      ta.value = lines;
+      ta.value = lines.join("\n");
       document.body.appendChild(ta);
       ta.select();
-      document.execCommand("copy");
+      try {
+        document.execCommand("copy");
+        showToast("Order Ticket copied to clipboard!");
+      } catch (e) {
+        showToast("Ready to show at the counter!");
+      }
       document.body.removeChild(ta);
-      showToast("Order Ticket copied to clipboard!");
     }
 
-    function switchTicketTab(tab) {
-      ticketBuilderTab = tab;
-      const bowlForm = document.getElementById("ticketFormBowl");
-      const coffeeForm = document.getElementById("ticketFormCoffee");
-      const lotusForm = document.getElementById("ticketFormLotus");
-      if (bowlForm) bowlForm.classList.toggle("hidden", tab !== "bowl");
-      if (coffeeForm) coffeeForm.classList.toggle("hidden", tab !== "coffee");
-      if (lotusForm) lotusForm.classList.toggle("hidden", tab !== "lotus");
-
-      const map = {
-        bowl: { el: document.getElementById("tabTicketBowl"), bg: "var(--accent-berry)", color: "#FFFFFF" },
-        coffee: { el: document.getElementById("tabTicketCoffee"), bg: "var(--accent-teal)", color: "#0C0E0D" },
-        lotus: { el: document.getElementById("tabTicketLotus"), bg: "var(--accent-copper)", color: "#FFFFFF" }
-      };
-
-      Object.entries(map).forEach(([key, cfg]) => {
-        if (!cfg.el) return;
-        if (key === tab) {
-          cfg.el.style.backgroundColor = cfg.bg;
-          cfg.el.style.color = cfg.color;
-          cfg.el.classList.remove("opacity-75");
-        } else {
-          cfg.el.style.backgroundColor = "transparent";
-          cfg.el.style.color = "inherit";
-          cfg.el.classList.add("opacity-75");
-        }
-      });
-    }
-
-    // Drawer Controls
     function openReceiptDrawer() {
       const drawer = document.getElementById("receiptDrawer");
       const backdrop = document.getElementById("receiptDrawerBackdrop");
@@ -1693,46 +1719,52 @@
     }
 
     // =========================================================================
-    // 5. BROADSHEET MENU + FLOATING CURSOR PHOTO PREVIEW
+    // 5. BROADSHEET CHALKBOARD MENU + CURSOR-FOLLOWING PHOTO PREVIEW
     // =========================================================================
-    const cursorPreview = document.getElementById("broadsheetCursorPreview");
-    const cursorImg = document.getElementById("broadsheetCursorImg");
-    const cursorLabel = document.getElementById("broadsheetCursorLabel");
-    let currentPreviewSrc = "";
-
     function renderBroadsheetMenu() {
       const container = document.getElementById("broadsheetRowsContainer");
+      const previewBox = document.getElementById("broadsheetCursorPreview");
+      const previewImg = document.getElementById("broadsheetCursorImg");
+      const previewLabel = document.getElementById("broadsheetCursorLabel");
       if (!container) return;
 
-      const filtered = broadsheetMenu.filter(item => {
+      const filtered = menuItems.filter(item => {
         const matchCat = activeBroadsheetCat === "all" || item.cat === activeBroadsheetCat;
-        const matchQ = item.name.toLowerCase().includes(broadsheetQuery) || item.desc.toLowerCase().includes(broadsheetQuery);
+        const matchQ = !broadsheetQuery ||
+          item.name.toLowerCase().includes(broadsheetQuery) ||
+          item.desc.toLowerCase().includes(broadsheetQuery) ||
+          item.tag.toLowerCase().includes(broadsheetQuery);
         return matchCat && matchQ;
       });
 
       if (filtered.length === 0) {
-        container.innerHTML = `<div class="col-span-full py-12 text-center font-mono text-sm opacity-70">No items matched "${escapeHtml(broadsheetQuery)}".</div>`;
+        container.innerHTML = `<div class="col-span-full py-10 text-center font-mono text-xs opacity-75">NO CHALKBOARD ITEMS MATCHED "${escapeHtml(broadsheetQuery)}". TRY "BREVE", "MERMAID", "BAGEL", OR "LOTUS".</div>`;
         return;
       }
 
       container.innerHTML = filtered.map(item => `
         <div
-          class="broadsheet-row py-5 px-2 flex items-start justify-between gap-4 group"
-          data-photo="${escapeHtml(item.photo)}"
-          data-title="${escapeHtml(item.name)}"
+          class="broadsheet-row py-4 pr-2 flex items-start justify-between gap-4 cursor-pointer"
+          data-preview-img="${escapeHtml(item.img)}"
+          data-preview-title="${escapeHtml(item.name)}"
         >
           <div class="space-y-1">
-            <h3 class="font-serif font-bold text-lg sm:text-xl transition-colors">${escapeHtml(item.name)}</h3>
-            <p class="text-xs sm:text-sm opacity-75 leading-relaxed max-w-xl">${escapeHtml(item.desc)}</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="font-serif font-bold text-xl leading-snug">${escapeHtml(item.name)}</h3>
+              <span class="font-mono text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded" style="background-color: var(--bg-surface); color: var(--accent-copper);">
+                ${escapeHtml(item.tag)}
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm opacity-80 leading-relaxed">${escapeHtml(item.desc)}</p>
           </div>
           <div class="flex flex-col items-end gap-2 shrink-0">
-            <span class="font-mono text-xs sm:text-sm font-extrabold" style="color: var(--accent-copper);">${escapeHtml(item.price)}</span>
+            <span class="font-mono text-xs font-extrabold" style="color: var(--accent-teal);">${escapeHtml(item.price)}</span>
             <button
               type="button"
               data-stamp-name="${escapeHtml(item.name)}"
               data-stamp-price="${escapeHtml(item.price)}"
-              class="px-3 py-1 rounded-lg border font-mono text-[10px] font-extrabold uppercase tracking-wider hover:bg-[#2EC4B6] hover:text-[#0C0E0D] hover:border-transparent transition"
-              style="border-color: var(--hairline);"
+              class="px-3 py-1.5 rounded-lg font-mono text-[11px] font-extrabold uppercase tracking-wider text-[#0C0E0D] transition-transform hover:scale-105 active:scale-95"
+              style="background-color: var(--accent-teal);"
             >
               + Stamp
             </button>
@@ -1740,33 +1772,43 @@
         </div>
       `).join("");
 
-      if (cursorPreview && cursorImg && window.matchMedia("(pointer: fine)").matches) {
+      if (previewBox && previewImg && previewLabel) {
         container.querySelectorAll(".broadsheet-row").forEach(row => {
           row.addEventListener("mouseenter", () => {
-            const src = row.dataset.photo;
-            const title = row.dataset.title;
-            if (src && currentPreviewSrc !== src) {
-              currentPreviewSrc = src;
-              attachMultiExtensionFallback(cursorImg, src, title);
-            }
-            if (cursorLabel) cursorLabel.textContent = title;
-            cursorPreview.classList.add("is-visible");
+            const src = row.dataset.previewImg;
+            const title = row.dataset.previewTitle;
+            if (src) setLocalImageWithFallback(previewImg, src, title);
+            if (title) previewLabel.textContent = title;
+            previewBox.classList.add("is-visible");
           });
           row.addEventListener("mousemove", e => {
-            const x = Math.min(window.innerWidth - 260, e.clientX + 20);
-            const y = Math.min(window.innerHeight - 190, Math.max(16, e.clientY - 85));
-            cursorPreview.style.transform = `translate3d(${x}px, ${y}px, 0) scale(1)`;
+            const x = Math.min(window.innerWidth - 264, e.clientX + 20);
+            const y = Math.min(window.innerHeight - 196, Math.max(16, e.clientY - 88));
+            previewBox.style.transform = `translate3d(${x}px, ${y}px, 0) scale(1)`;
           });
           row.addEventListener("mouseleave", () => {
-            cursorPreview.classList.remove("is-visible");
+            previewBox.classList.remove("is-visible");
           });
         });
       }
     }
 
     // =========================================================================
-    // 6. KETCHIKAN AKST CLOCK, THEME & AMBIENT HARBOR MIST CANVAS
+    // 6. KETCHIKAN AKST CLOCK, THEME TOGGLE, TOAST & AMBIENT FJORD MIST CANVAS
     // =========================================================================
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById("toastBanner");
+      const msgEl = document.getElementById("toastMessage");
+      if (!toast || !msgEl) return;
+      msgEl.textContent = msg;
+      toast.classList.remove("opacity-0", "translate-y-4");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-4");
+      }, 2600);
+    }
+
     function updateAkstClock() {
       try {
         const now = new Date();
@@ -1776,77 +1818,90 @@
           minute: "2-digit",
           hour12: true
         }).format(now);
-        const heroClock = document.getElementById("heroAkstStatus");
+        const dayStr = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Anchorage",
+          weekday: "short"
+        }).format(now);
+        const hour24 = parseInt(new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Anchorage",
+          hour: "numeric",
+          hour12: false
+        }).format(now), 10);
+
+        const isOpen = hour24 >= 6 && hour24 < 18;
         const railClock = document.getElementById("railAkstClock");
-        if (heroClock) heroClock.textContent = `${timeStr} AKST`;
-        if (railClock) railClock.textContent = timeStr.replace(" ", "\n");
-      } catch (e) {}
+        const heroStatus = document.getElementById("heroAkstStatus");
+        if (railClock) railClock.innerHTML = `${timeStr}<br/>AKST`;
+        if (heroStatus) {
+          heroStatus.textContent = `${dayStr} ${timeStr} AKST • ${isOpen ? "OPEN NOW" : "OPENS 6AM TONGASS / 7AM MILL ST"}`;
+        }
+      } catch (e) {
+        const heroStatus = document.getElementById("heroAkstStatus");
+        if (heroStatus) heroStatus.textContent = "KETCHIKAN, AK • OPEN DAILY";
+      }
     }
 
     function toggleTheme() {
       document.documentElement.classList.toggle("dark");
       const isDark = document.documentElement.classList.contains("dark");
-      showToast(isDark ? "Midnight Harbor Obsidian Mode" : "Cedar Broadsheet Daylight Mode");
-    }
-
-    let toastTimer;
-    function showToast(msg) {
-      const el = document.getElementById("toastBanner");
-      const txt = document.getElementById("toastMessage");
-      if (!el || !txt) return;
-      txt.textContent = msg;
-      el.classList.remove("opacity-0", "translate-y-4");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.add("opacity-0", "translate-y-4"), 2400);
+      showToast(isDark ? "Midnight Harbor Dark Mode" : "Daylight Cedar Broadsheet Mode");
     }
 
     function initAmbientMistCanvas() {
       const canvas = document.getElementById("mistCanvas");
-      if (!canvas || !canvas.getContext) return;
+      if (!canvas) return;
       const ctx = canvas.getContext("2d");
-      let w = 0;
-      let h = 0;
+      if (!ctx) return;
 
-      const puffs = Array.from({ length: 14 }, (_, i) => ({
-        x: Math.random() * window.innerWidth,
-        y: Math.random() * window.innerHeight,
-        r: 80 + Math.random() * 120,
-        vx: (Math.random() - 0.5) * 0.2,
-        vy: -0.14 - Math.random() * 0.16,
-        color: i % 2 === 0 ? "rgba(46, 196, 182, 0.045)" : "rgba(224, 122, 58, 0.04)"
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+
+      const particles = Array.from({ length: 22 }, (_, i) => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: 45 + Math.random() * 95,
+        vx: (Math.random() - 0.5) * 0.25,
+        vy: -0.14 - Math.random() * 0.22,
+        tint: i % 3 === 0
+          ? "rgba(47, 163, 150, 0.045)"
+          : i % 3 === 1
+          ? "rgba(224, 122, 61, 0.04)"
+          : "rgba(217, 78, 134, 0.032)"
       }));
 
-      function resize() {
+      window.addEventListener("resize", () => {
         w = canvas.width = window.innerWidth;
         h = canvas.height = window.innerHeight;
-      }
-      window.addEventListener("resize", resize);
-      resize();
+      });
 
       function tick() {
         ctx.clearRect(0, 0, w, h);
-        puffs.forEach(p => {
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
           p.x += p.vx;
           p.y += p.vy;
           if (p.y + p.r < 0) {
             p.y = h + p.r;
             p.x = Math.random() * w;
           }
+          if (p.x < -p.r) p.x = w + p.r;
+          if (p.x > w + p.r) p.x = -p.r;
+
           const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r);
-          grad.addColorStop(0, p.color);
+          grad.addColorStop(0, p.tint);
           grad.addColorStop(1, "rgba(0,0,0,0)");
           ctx.fillStyle = grad;
           ctx.beginPath();
           ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
           ctx.fill();
-        });
+        }
         requestAnimationFrame(tick);
       }
-      tick();
+      requestAnimationFrame(tick);
     }
 
     // =========================================================================
-    // 7. FIXED LIQUID EDGE-BLUR GALLERY REEL (ALL 9 REAL PHOTOS)
+    // 7. FIXED LIQUID EDGE-BLUR GALLERY REEL (ALL 10 REAL PHOTOS)
     // =========================================================================
     function initLgEdgeBlurCarousel() {
       const root = document.getElementById("lgEdgeCarousel");
@@ -1858,14 +1913,15 @@
 
       const photos = [
         { src: "Screenshot 2026-12-12 140235.jpg", title: "449 Mill St Cedar Storefront & Teal Patio Benches" },
-        { src: "Screenshot 2026-12-12 140301.jpg", title: "Berry Mermaid Bowl w/ Kiwi, Strawberries & Granola" },
-        { src: "Screenshot 2026-12-12 140254.jpg", title: "Local Grounds Hot Roast & Iced Caramel Latte" },
-        { src: "Screenshot 2026-12-12 140307.jpg", title: "Toasted Everything Bagel Breakfast Sandwich & Iced Coffee" },
-        { src: "Screenshot 2026-12-12 140248.jpg", title: "Knotty-Pine Interior & Framed Chalkboard Menus" },
-        { src: "Screenshot 2026-12-12 140242.jpg", title: "Covered Timber Porch & Teal Bench Seating" },
-        { src: "Screenshot 2026-12-12 140313.jpg", title: "Blueberry Banana Smoothie & Toasted Croissant" },
-        { src: "Screenshot 2026-12-12 140319.jpg", title: "Grilled Artisan Panini & Kettle Chips" },
-        { src: "Screenshot 2026-12-12 140324.jpg", title: "Local Grounds Whole-Bean Coffee Bags, Tees & Art" }
+        { src: "Screenshot 2026-12-12 140403.jpg", title: "Berry Mermaid Bowl w/ Kiwi, Strawberries & Granola" },
+        { src: "Screenshot 2026-12-12 140413.jpg", title: "Local Grounds Hot Roast & Iced Caramel Latte" },
+        { src: "Screenshot 2026-12-12 140420.jpg", title: "Toasted Everything Bagel Breakfast Sandwich & Iced Coffee" },
+        { src: "Screenshot 2026-12-12 140427.jpg", title: "Blueberry Banana Smoothie & Toasted Croissant" },
+        { src: "Screenshot 2026-12-12 140437.jpg", title: "Knotty-Pine Interior & Framed Chalkboard Menus" },
+        { src: "Screenshot 2026-12-12 140456.jpg", title: "Covered Timber Porch & Teal Bench Seating" },
+        { src: "Screenshot 2026-12-12 140533.jpg", title: "Grilled Artisan Panini & Kettle Chips" },
+        { src: "Screenshot 2026-12-12 140551.jpg", title: "Ketchikan Waterfront Espresso & Cold Bar" },
+        { src: "Screenshot 2026-12-12 140622.jpg", title: "Local Grounds Whole-Bean Coffee Bags, Tees & Art" }
       ];
 
       const cfg = {
@@ -1975,7 +2031,7 @@
           if (node.currentSrc !== item.src) {
             node.currentSrc = item.src;
             node.img.alt = item.title;
-            attachMultiExtensionFallback(node.img, item.src, item.title);
+            setLocalImageWithFallback(node.img, item.src, item.title);
           }
 
           node.frame.classList.toggle("is-center-frame", dist < 0.35);
